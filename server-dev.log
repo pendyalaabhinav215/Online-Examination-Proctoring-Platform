@@ -1,0 +1,9 @@
+
+> online-examination-proctoring-platform@1.0.0 dev:server
+> npm run dev --workspace server
+
+
+> online-exam-server@1.0.0 dev
+> node src/index.js
+
+API listening on http://localhost:4000
